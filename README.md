@@ -71,6 +71,19 @@ This project is licensed under the MIT License.
 - [Flask](https://flask.palletsprojects.com/)
 - Machine Learning and Deep Learning communities
 
+![1](https://github.com/user-attachments/assets/378e748b-66f3-4ce6-a6a4-0739fb4ead92)
+![2](https://github.com/user-attachments/assets/7774ad60-895f-4953-a20a-0752ec866073)
+![3](https://github.com/user-attachments/assets/a7e67e4d-c19c-49c0-a8d8-fd5137a89bb2)
+![11](https://github.com/user-attachments/assets/d7744d0b-f8b9-46fe-8613-e18cf2898140)
+![22](https://github.com/user-attachments/assets/faabf041-7d64-45d3-9bb2-2ad808bab696)
+![33](https://github.com/user-attachments/assets/081a85ba-aba0-4100-a7a5-5a9a707ad951)
+![44](https://github.com/user-attachments/assets/206ee1aa-40d2-456c-a86a-694d19301ad4)
+![55](https://github.com/user-attachments/assets/fc3014a6-dec4-47c5-8c4a-a54ea42b9762)
+![66](https://github.com/user-attachments/assets/5cdf1c77-b71b-488c-a29e-0fa9ec77c087)
+
+
+
 ---
 
 *Improving Agriculture, Improving Lives, Cultivating Crops To Make Farmers Increase Profit.*
+
